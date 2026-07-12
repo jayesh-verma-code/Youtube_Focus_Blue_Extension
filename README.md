@@ -1,4 +1,4 @@
-# Youtube Focus Blue | Chrome Extension
+# Youtube Focus Blur | Chrome Extension
 
 It will blue the Youtube thubnails, title, short and playlist except the channel you have selected.
 
