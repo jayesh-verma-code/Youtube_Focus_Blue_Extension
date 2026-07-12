@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Focus Blur",
+  "version": "1.0",
+  "description": "Blurs YouTube thumbnails and hides Shorts/Playlists to reduce distraction, except videos from a chosen channel.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
