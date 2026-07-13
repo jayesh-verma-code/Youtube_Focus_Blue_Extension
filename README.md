@@ -7,7 +7,7 @@ Blur the Youtube videos thubnails, title, short and playlist **except the channe
 
 
 
-![image](https://res.cloudinary.com/dzhczzqwf/image/upload/v1783829160/Screenshot_2026-07-12_093340_hfw5uh.png)
+![image](https://res.cloudinary.com/dzhczzqwf/image/upload/v1783921525/youtube-blue-focus-img_ltftcd.png)
 
 ## Usage Guide
 1. Download the latesh version, unzip the folder `youtube-focus-extension` (should contain two file `content.js` and `manifest.json`)
